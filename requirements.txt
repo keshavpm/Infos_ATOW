@@ -1,0 +1,10 @@
+openai-whisper
+moviepy
+langchain-ollama
+chromadb
+torch
+torchaudio
+fastapi
+uvicorn
+python-multipart
+requests
